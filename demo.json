@@ -1,0 +1,17 @@
+{
+  "app": "fictional-library",
+  "target_release": "v3",
+  "requirements": [
+    {"name":"CATALOG_REGION","scope":"app","required":true},
+    {"name":"SUMMARY_SERVICE","scope":"gateway","required":true},
+    {"name":"NOTICE_SENDER","scope":"gateway","required":true},
+    {"name":"REPORT_FORMAT","scope":"app","required":true},
+    {"name":"WELCOME_THEME","scope":"app","required":false}
+  ],
+  "observations": [
+    {"app":"fictional-library","release":"v3","name":"CATALOG_REGION","scope":"app","present":true},
+    {"app":"fictional-library","release":"v2","name":"SUMMARY_SERVICE","scope":"gateway","present":true},
+    {"app":"fictional-library","release":"v3","name":"NOTICE_SENDER","scope":"app","present":true},
+    {"app":"other-app","release":"v3","name":"REPORT_FORMAT","scope":"app","present":true}
+  ]
+}
